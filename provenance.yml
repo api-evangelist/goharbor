@@ -158,6 +158,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -167,7 +170,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -218,21 +221,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -243,6 +231,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/goharbor-lifecycle.yml:
@@ -379,9 +370,123 @@ artifacts:
   openapi/goharbor-webhookjob-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/goharbor-artifact-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-audit-log-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-configure-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-gc-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/goharbor-harbor-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/goharbor-health-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-icon-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-immutable-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-job-service-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-label-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-ldap-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-member-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-oidc-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-permissions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-ping-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-preheat-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-project-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-projectmetadata-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-purge-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-quota-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-registry-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-replication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-repository-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-retention-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-robot-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-scan-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-scan-data-export-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-scanall-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-scanner-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-schedule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-securityhub-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-statistic-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-system-info-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-systemcveallowlist-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-user-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-user-group-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-webhook-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/goharbor-webhookjob-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/goharbor-packages.yml:
     method: searched
     evidence: declared in the artifact
